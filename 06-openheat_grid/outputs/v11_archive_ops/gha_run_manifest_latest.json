@@ -1,8 +1,8 @@
 {
-  "run_id": "gha_20261129_092358Z",
-  "scheduled_at_utc": "2026-11-29T09:23:58Z",
-  "started_at_utc": "2026-11-29T09:23:58Z",
-  "completed_at_utc": "2026-11-29T09:24:18Z",
+  "run_id": "gha_20261129_181556Z",
+  "scheduled_at_utc": "2026-11-29T18:15:55Z",
+  "started_at_utc": "2026-11-29T18:15:56Z",
+  "completed_at_utc": "2026-11-29T18:16:55Z",
   "source": "gha",
   "exit_code": 0,
   "rows_fetched": 30,
@@ -42,6 +42,6 @@
   ],
   "warnings": [],
   "api_status": "ok",
-  "commit_sha": "d4b7dadac05930afd679984b376567dda5d22646",
+  "commit_sha": "bb2ddd5b00f949afc8f12446695d46b659b84426",
   "chunk_path": "data/calibration/v11/live_chunks/wbgt_pairs_2026-11-29.csv.gz"
 }
