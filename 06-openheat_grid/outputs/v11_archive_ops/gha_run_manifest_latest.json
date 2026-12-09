@@ -1,8 +1,8 @@
 {
-  "run_id": "gha_20261208_221159Z",
-  "scheduled_at_utc": "2026-12-08T22:11:59Z",
-  "started_at_utc": "2026-12-08T22:11:59Z",
-  "completed_at_utc": "2026-12-08T22:17:11Z",
+  "run_id": "gha_20261209_065207Z",
+  "scheduled_at_utc": "2026-12-09T06:52:07Z",
+  "started_at_utc": "2026-12-09T06:52:07Z",
+  "completed_at_utc": "2026-12-09T06:52:26Z",
   "source": "gha",
   "exit_code": 0,
   "rows_fetched": 30,
@@ -40,11 +40,8 @@
     "S187",
     "S910"
   ],
-  "warnings": [
-    "openmeteo station_S141: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=35)\"))",
-    "openmeteo station_S180: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=35)\"))"
-  ],
-  "api_status": "warn",
-  "commit_sha": "4eb67c0130982e7dad22506ff323237f416c14f7",
-  "chunk_path": "data/calibration/v11/live_chunks/wbgt_pairs_2026-12-08.csv.gz"
+  "warnings": [],
+  "api_status": "ok",
+  "commit_sha": "846e19e0159ba4fd3351da5cb267170cb2b19fd9",
+  "chunk_path": "data/calibration/v11/live_chunks/wbgt_pairs_2026-12-09.csv.gz"
 }
